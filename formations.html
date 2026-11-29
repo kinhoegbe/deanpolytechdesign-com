@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0056b3">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/logo-dpd.png">
+    <meta name="description" content="Formations pratiques et certifiantes à Cotonou : réparation mobile, électricité, solaire, climatisation, informatique, graphisme.">
+    <title>Formations DPD - DEAN POLYTECH DESIGN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .formations-page {
+            padding: 60px 0;
+        }
+
+        .formation-intro {
+            background: var(--light-blue);
+            padding: 40px;
+            border-radius: 10px;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .formation-intro h2 {
+            color: var(--dark-blue);
+            margin-bottom: 15px;
+        }
+
+        .formations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .formation-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .formation-header {
+            background: var(--primary-blue);
+            color: var(--white);
+            padding: 25px;
+            text-align: center;
+        }
+
+        .formation-header i {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .formation-header h3 {
+            font-size: 1.3rem;
+        }
+
+        .formation-body {
+            padding: 25px;
+        }
+
+        .formation-body ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .formation-body li {
+            padding: 8px 0;
+            color: var(--gray);
+        }
+
+        .formation-body li i {
+            color: var(--primary-blue);
+            margin-right: 10px;
+        }
+
+        .formation-footer {
+            padding: 20px 25px;
+            background: var(--light-gray);
+            text-align: center;
+        }
+
+        .inscription-info {
+            background: var(--light-blue);
+            padding: 35px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+
+        .inscription-info h3 {
+            color: var(--dark-blue);
+            margin-bottom: 20px;
+        }
+
+        .inscription-info ul {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .inscription-info li {
+            padding: 10px 0;
+            color: var(--dark);
+        }
+
+        .inscription-info li i {
+            color: var(--primary-blue);
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="images/logo-dpd.png" alt="Logo DPD" class="logo" width="45" height="45">
+                <span class="brand-name">DEAN POLYTECH DESIGN</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="formations.html" class="active">Formations</a></li>
+                <li><a href="market.html">DPD Market</a></li>
+                <li><a href="realisations.html">Réalisations</a></li>
+                <li><a href="apropos.html">À Propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="formations-page">
+        <div class="container">
+            <h2 class="section-title">FORMATION DPD</h2>
+
+            <div class="formation-intro">
+                <h2>Devenez un professionnel qualifié</h2>
+                <p>DPD propose des formations pratiques et certifiantes dans nos domaines d'expertise. Nos formations sont adaptées aux débutants comme aux professionnels souhaitant se perfectionner.</p>
+            </div>
+
+            <div class="formations-grid">
+                <div class="formation-card">
+                    <div class="formation-header">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Réparation Mobile</h3>
+                    </div>
+                    <div class="formation-body">
+                        <ul>
+                            <li><i class="fas fa-clock"></i> Durée : 3 - 6 mois</li>
+                            <li><i class="fas fa-certificate"></i> Certification DPD</li>
+                            <li><i class="fas fa-user-graduate"></i> Niveau : Débutant à Avancé</li>
+                            <li><i class="fas fa-tools"></i> Pratique intensive</li>
+                        </ul>
+                    </div>
+                    <div class="formation-footer">
+                        <a href="contact.html" class="btn btn-primary">S'inscrire</a>
+                    </div>
+                </div>
+
+                <div class="formation-card">
+                    <div class="formation-header">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Électricité Bâtiment</h3>
+                    </div>
+                    <div class="formation-body">
+                        <ul>
+                            <li><i class="fas fa-clock"></i> Durée : 6 - 12 mois</li>
+                            <li><i class="fas fa-certificate"></i> Certification DPD</li>
+                            <li><i class="fas fa-user-graduate"></i> Niveau : Débutant à Avancé</li>
+                            <li><i class="fas fa-tools"></i> Travaux pratiques inclus</li>
+                        </ul>
+                    </div>
+                    <div class="formation-footer">
+                        <a href="contact.html" class="btn btn-primary">S'inscrire</a>
+                    </div>
+                </div>
+
+                <div class="formation-card">
+                    <div class="formation-header">
+                        <i class="fas fa-solar-panel"></i>
+                        <h3>Installation Solaire</h3>
+                    </div>
+                    <div class="formation-body">
+                        <ul>
+                            <li><i class="fas fa-clock"></i> Durée : 4 - 8 mois</li>
+                            <li><i class="fas fa-certificate"></i> Certification DPD</li>
+                            <li><i class="fas fa-user-graduate"></i> Niveau : Intermédiaire</li>
+                            <li><i class="fas fa-tools"></i> Installation réelle</li>
+                        </ul>
+                    </div>
+                    <div class="formation-footer">
+                        <a href="contact.html" class="btn btn-primary">S'inscrire</a>
+                    </div>
+                </div>
+
+                <div class="formation-card">
+                    <div class="formation-header">
+                        <i class="fas fa-snowflake"></i>
+                        <h3>Froid & Climatisation</h3>
+                    </div>
+                    <div class="formation-body">
+                        <ul>
+                            <li><i class="fas fa-clock"></i> Durée : 6 - 12 mois</li>
+                            <li><i class="fas fa-certificate"></i> Certification DPD</li>
+                            <li><i class="fas fa-user-graduate"></i> Niveau : Débutant à Avancé</li>
+                            <li><i class="fas fa-tools"></i> Manipulation de gaz</li>
+                        </ul>
+                    </div>
+                    <div class="formation-footer">
+                        <a href="contact.html" class="btn btn-primary">S'inscrire</a>
+                    </div>
+                </div>
+
+                <div class="formation-card">
+                    <div class="formation-header">
+                        <i class="fas fa-laptop"></i>
+                        <h3>Informatique & Maintenance</h3>
+                    </div>
+                    <div class="formation-body">
+                        <ul>
+                            <li><i class="fas fa-clock"></i> Durée : 6 - 12 mois</li>
+                            <li><i class="fas fa-certificate"></i> Certification DPD</li>
+                            <li><i class="fas fa-user-graduate"></i> Niveau : Tous niveaux</li>
+                            <li><i class="fas fa-tools"></i> Atelier pratique</li>
+                        </ul>
+                    </div>
+                    <div class="formation-footer">
+                        <a href="contact.html" class="btn btn-primary">S'inscrire</a>
+                    </div>
+                </div>
+
+                <div class="formation-card">
+                    <div class="formation-header">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Graphisme & Design</h3>
+                    </div>
+                    <div class="formation-body">
+                        <ul>
+                            <li><i class="fas fa-clock"></i> Durée : 3 - 6 mois</li>
+                            <li><i class="fas fa-certificate"></i> Certification DPD</li>
+                            <li><i class="fas fa-user-graduate"></i> Niveau : Débutant à Avancé</li>
+                            <li><i class="fas fa-tools"></i> Logiciels professionnels</li>
+                        </ul>
+                    </div>
+                    <div class="formation-footer">
+                        <a href="contact.html" class="btn btn-primary">S'inscrire</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="inscription-info">
+                <h3>Conditions d'Inscription</h3>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Être âgé d'au moins 16 ans</li>
+                    <li><i class="fas fa-check-circle"></i> Avoir un niveau scolaire minimum (selon la formation)</li>
+                    <li><i class="fas fa-check-circle"></i> Fournir une pièce d'identité</li>
+                    <li><i class="fas fa-check-circle"></i> Remplir le formulaire d'inscription</li>
+                    <li><i class="fas fa-check-circle"></i> Payer les frais de formation (échelonnement possible)</li>
+                </ul>
+                <div class="text-center">
+                    <a href="contact.html" class="btn btn-primary btn-large">Demander plus d'informations</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 DEAN POLYTECH DESIGN. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

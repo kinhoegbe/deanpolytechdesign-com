@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0056b3">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/logo-dpd.png">
+    <meta name="description" content="DPD Market : téléphones, accessoires, chargeurs, matériel électrique et solaire. Commandez via WhatsApp à Cotonou.">
+    <title>DPD Market - Boutique en Ligne</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .market-page {
+            padding: 60px 0;
+        }
+
+        .categories-filter {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .category-btn {
+            padding: 10px 20px;
+            background: var(--light-gray);
+            border: 2px solid transparent;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .category-btn:hover, .category-btn.active {
+            background: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            background: var(--light-gray);
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-image i {
+            font-size: 4rem;
+            color: var(--gray);
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            color: var(--dark-blue);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .product-info .category {
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .product-info .price {
+            color: var(--primary-blue);
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .product-btn {
+            width: 100%;
+            padding: 12px;
+            background: var(--primary-blue);
+            color: var(--white);
+            border: none;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .product-btn:hover {
+            background: var(--dark-blue);
+        }
+
+        .market-intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .market-intro p {
+            max-width: 700px;
+            margin: 0 auto;
+            color: var(--gray);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="images/logo-dpd.png" alt="Logo DPD" class="logo" width="45" height="45">
+                <span class="brand-name">DEAN POLYTECH DESIGN</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="market.html" class="active">DPD Market</a></li>
+                <li><a href="realisations.html">Réalisations</a></li>
+                <li><a href="apropos.html">À Propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="market-page">
+        <div class="container">
+            <h2 class="section-title">DPD Market</h2>
+
+            <div class="market-intro">
+                <p>Découvrez notre catalogue de produits électroniques, accessoires, équipements et matériel professionnel. Commandez directement ou demandez le prix via WhatsApp.</p>
+            </div>
+
+            <div class="categories-filter">
+                <button class="category-btn active">Tous</button>
+                <button class="category-btn">Téléphones</button>
+                <button class="category-btn">Accessoires GSM</button>
+                <button class="category-btn">Chargeurs</button>
+                <button class="category-btn">Écrans</button>
+                <button class="category-btn">Informatique</button>
+                <button class="category-btn">Matériel Électrique</button>
+                <button class="category-btn">Solaire</button>
+                <button class="category-btn">Outils Pro</button>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="product-info">
+                        <h3>Smartphone Android</h3>
+                        <p class="category">Téléphones</p>
+                        <p class="price">Sur demande</p>
+                        <button class="product-btn" onclick="commander('Smartphone Android')">Commander / Demander le prix</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"><i class="fas fa-charging-station"></i></div>
+                    <div class="product-info">
+                        <h3>Chargeur Rapide USB-C</h3>
+                        <p class="category">Chargeurs</p>
+                        <p class="price">Sur demande</p>
+                        <button class="product-btn" onclick="commander('Chargeur Rapide USB-C')">Commander / Demander le prix</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"><i class="fas fa-headphones"></i></div>
+                    <div class="product-info">
+                        <h3>Écouteurs Bluetooth</h3>
+                        <p class="category">Accessoires GSM</p>
+                        <p class="price">Sur demande</p>
+                        <button class="product-btn" onclick="commander('Écouteurs Bluetooth')">Commander / Demander le prix</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"><i class="fas fa-laptop"></i></div>
+                    <div class="product-info">
+                        <h3>Ordinateur Portable</h3>
+                        <p class="category">Informatique</p>
+                        <p class="price">Sur demande</p>
+                        <button class="product-btn" onclick="commander('Ordinateur Portable')">Commander / Demander le prix</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"><i class="fas fa-plug"></i></div>
+                    <div class="product-info">
+                        <h3>Câble de Charge</h3>
+                        <p class="category">Accessoires GSM</p>
+                        <p class="price">Sur demande</p>
+                        <button class="product-btn" onclick="commander('Câble de Charge')">Commander / Demander le prix</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"><i class="fas fa-solar-panel"></i></div>
+                    <div class="product-info">
+                        <h3>Panneau Solaire 100W</h3>
+                        <p class="category">Solaire</p>
+                        <p class="price">Sur demande</p>
+                        <button class="product-btn" onclick="commander('Panneau Solaire 100W')">Commander / Demander le prix</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"><i class="fas fa-tools"></i></div>
+                    <div class="product-info">
+                        <h3>Kit Outils Électricien</h3>
+                        <p class="category">Outils Pro</p>
+                        <p class="price">Sur demande</p>
+                        <button class="product-btn" onclick="commander('Kit Outils Électricien')">Commander / Demander le prix</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"><i class="fas fa-desktop"></i></div>
+                    <div class="product-info">
+                        <h3>Écran LCD Smartphone</h3>
+                        <p class="category">Écrans</p>
+                        <p class="price">Sur demande</p>
+                        <button class="product-btn" onclick="commander('Écran LCD Smartphone')">Commander / Demander le prix</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <p style="margin-bottom: 20px; color: var(--gray);">
+                    <i class="fab fa-whatsapp"></i> Commandez facilement via WhatsApp : <strong>+229 90 21 65 59</strong>
+                </p>
+                <a href="contact.html" class="btn btn-primary btn-large">Nous contacter pour un produit</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 DEAN POLYTECH DESIGN. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script>
+        function commander(produit) {
+            const whatsapp = DPD_WHATSAPP;
+            const message = encodeURIComponent("Bonjour DPD, je suis intéressé par : " + produit);
+            window.open("https://wa.me/" + whatsapp + "?text=" + message, "_blank");
+        }
+    </script>
+</body>
+</html>

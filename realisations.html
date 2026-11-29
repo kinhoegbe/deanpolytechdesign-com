@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0056b3">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/logo-dpd.png">
+    <meta name="description" content="Découvrez les réalisations de DEAN POLYTECH DESIGN : installations électriques, solaires, climatisation, réparations et graphisme.">
+    <title>Nos Réalisations - DEAN POLYTECH DESIGN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .realisations-page {
+            padding: 60px 0;
+        }
+
+        .gallery-filter {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            background: var(--light-gray);
+            border: 2px solid transparent;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-item {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-image {
+            background: var(--light-gray);
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .gallery-image i {
+            font-size: 4rem;
+            color: var(--gray);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 86, 179, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay i {
+            color: var(--white);
+            font-size: 2.5rem;
+        }
+
+        .gallery-info {
+            padding: 20px;
+        }
+
+        .gallery-info h3 {
+            color: var(--dark-blue);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .gallery-info p {
+            color: var(--gray);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .gallery-info .category {
+            display: inline-block;
+            background: var(--light-blue);
+            color: var(--primary-blue);
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="images/logo-dpd.png" alt="Logo DPD" class="logo" width="45" height="45">
+                <span class="brand-name">DEAN POLYTECH DESIGN</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="market.html">DPD Market</a></li>
+                <li><a href="realisations.html" class="active">Réalisations</a></li>
+                <li><a href="apropos.html">À Propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="realisations-page">
+        <div class="container">
+            <h2 class="section-title">Nos Réalisations</h2>
+
+            <div class="gallery-filter">
+                <button class="filter-btn active">Tous</button>
+                <button class="filter-btn">Électricité</button>
+                <button class="filter-btn">Solaire</button>
+                <button class="filter-btn">Climatisation</button>
+                <button class="filter-btn">Antennes</button>
+                <button class="filter-btn">Réparations</button>
+                <button class="filter-btn">Graphisme</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <i class="fas fa-bolt"></i>
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Installation Électrique Résidentielle</h3>
+                        <p>Mise aux normes complète d'une maison à Cotonou</p>
+                        <span class="category">Électricité</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <i class="fas fa-solar-panel"></i>
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Installation Solaire 5kW</h3>
+                        <p>Système photovoltaïque pour entreprise</p>
+                        <span class="category">Solaire</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <i class="fas fa-wind"></i>
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Climatisation Split System</h3>
+                        <p>Installation de 3 unités dans un bureau</p>
+                        <span class="category">Climatisation</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <i class="fas fa-satellite-dish"></i>
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Antenne Parabolique</h3>
+                        <p>Installation et réglage pour réception optimale</p>
+                        <span class="category">Antennes</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Réparation iPhone</h3>
+                        <p>Remplacement d'écran et batterie</p>
+                        <span class="category">Réparations</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <i class="fas fa-paint-brush"></i>
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Design Logo Entreprise</h3>
+                        <p>Création d'identité visuelle complète</p>
+                        <span class="category">Graphisme</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <i class="fas fa-car-battery"></i>
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Système Solaire Autonome</h3>
+                        <p>Installation avec batteries pour zone rurale</p>
+                        <span class="category">Solaire</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <i class="fas fa-laptop"></i>
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Maintenance Parc Informatique</h3>
+                        <p>Réparation de 15 ordinateurs d'entreprise</p>
+                        <span class="category">Réparations</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <i class="fas fa-broadcast-tower"></i>
+                        <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Installation Électrique Industrielle</h3>
+                        <p>Tableau électrique triphasé pour usine</p>
+                        <span class="category">Électricité</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 DEAN POLYTECH DESIGN. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

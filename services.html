@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0056b3">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/logo-dpd.png">
+    <meta name="description" content="Réparation mobile, électricité, solaire, climatisation, antennes, informatique et graphisme à Cotonou. Demandez votre devis gratuit auprès de DEAN POLYTECH DESIGN.">
+    <title>Nos Services - DEAN POLYTECH DESIGN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .services-page {
+            padding: 60px 0;
+        }
+
+        .services-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-item {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .service-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            background: var(--light-blue);
+            padding: 30px;
+            text-align: center;
+        }
+
+        .service-icon i {
+            font-size: 3.5rem;
+            color: var(--primary-blue);
+        }
+
+        .service-content {
+            padding: 25px;
+        }
+
+        .service-content h3 {
+            color: var(--dark-blue);
+            margin-bottom: 12px;
+            font-size: 1.4rem;
+        }
+
+        .service-content p {
+            color: var(--gray);
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .service-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: var(--primary-blue);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .service-btn:hover {
+            background: var(--dark-blue);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="images/logo-dpd.png" alt="Logo DPD" class="logo" width="45" height="45">
+                <span class="brand-name">DEAN POLYTECH DESIGN</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="market.html">DPD Market</a></li>
+                <li><a href="realisations.html">Réalisations</a></li>
+                <li><a href="apropos.html">À Propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="services-page">
+        <div class="container">
+            <h2 class="section-title">Nos Services</h2>
+            <div class="services-list">
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="service-content">
+                        <h3>Réparation Mobile</h3>
+                        <p>Réparation et maintenance de téléphones, smartphones et iPhone. Écrans, batteries, connecteurs et plus.</p>
+                        <a href="devis.html" class="service-btn">Demander un devis</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-plug"></i></div>
+                    <div class="service-content">
+                        <h3>Accessoires Électroniques</h3>
+                        <p>Vente d'accessoires et équipements électroniques de qualité : chargeurs, écouteurs, câbles, etc.</p>
+                        <a href="market.html" class="service-btn">Voir les produits</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-bolt"></i></div>
+                    <div class="service-content">
+                        <h3>Électricité</h3>
+                        <p>Installation et maintenance électrique pour bâtiments résidentiels et industriels.</p>
+                        <a href="devis.html" class="service-btn">Demander un devis</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-solar-panel"></i></div>
+                    <div class="service-content">
+                        <h3>Solaire Photovoltaïque</h3>
+                        <p>Installation et maintenance de systèmes solaires pour particuliers et entreprises.</p>
+                        <a href="devis.html" class="service-btn">Demander un devis</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-snowflake"></i></div>
+                    <div class="service-content">
+                        <h3>Froid & Climatisation</h3>
+                        <p>Installation, maintenance et réparation de systèmes de climatisation et équipements frigorifiques.</p>
+                        <a href="devis.html" class="service-btn">Demander un devis</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-satellite-dish"></i></div>
+                    <div class="service-content">
+                        <h3>Antennes Paraboliques</h3>
+                        <p>Installation et réglage d'antennes paraboliques pour une réception optimale.</p>
+                        <a href="devis.html" class="service-btn">Demander un devis</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-laptop"></i></div>
+                    <div class="service-content">
+                        <h3>Informatique</h3>
+                        <p>Maintenance, réparation et vente d'équipements informatiques : ordinateurs, imprimantes, etc.</p>
+                        <a href="devis.html" class="service-btn">Demander un devis</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                    <div class="service-content">
+                        <h3>Graphisme</h3>
+                        <p>Communication visuelle : logos, affiches, cartes de visite, supports publicitaires.</p>
+                        <a href="devis.html" class="service-btn">Demander un devis</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <div class="service-content">
+                        <h3>Vente d'Équipements</h3>
+                        <p>Téléphones, ordinateurs et appareils électroniques neufs et reconditionnés.</p>
+                        <a href="market.html" class="service-btn">Voir la boutique</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-tools"></i></div>
+                    <div class="service-content">
+                        <h3>Maintenance Générale</h3>
+                        <p>Réparation et maintenance de différents équipements techniques et électroniques.</p>
+                        <a href="devis.html" class="service-btn">Demander un devis</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="service-content">
+                        <h3>Formations</h3>
+                        <p>Formations professionnelles et techniques dans nos domaines d'expertise.</p>
+                        <a href="formations.html" class="service-btn">En savoir plus</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>DEAN POLYTECH DESIGN</h3>
+                    <p>Le tout en un pour vous servir</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +229 01 90 21 65 59</li>
+                        <li><i class="fas fa-envelope"></i> deanpolytechdesign@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DEAN POLYTECH DESIGN. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
